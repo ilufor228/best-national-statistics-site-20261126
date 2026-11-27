@@ -1,0 +1,17 @@
+[
+  {
+    "path": "#/",
+    "file": "1-overview.jpg",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "path": "#/economy",
+    "file": "2-economy.jpg",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "path": "#/regions",
+    "file": "3-regions-phone.jpg",
+    "viewport": { "width": 390, "height": 844 }
+  }
+]
